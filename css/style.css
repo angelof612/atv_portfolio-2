@@ -1,0 +1,89 @@
+  /*
+  ===========================================
+  Geral
+  ===========================================
+  */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+:root {
+    --main-bg-color: #F5F5F5;
+    font-size: clamp(0.9375rem, 0.9119rem + 0.1136vw, 3rem);
+    font-family: "Montserrat", sans-serif;
+  }
+  a{
+      text-decoration: none; /* remove o sublinhado dos links */
+      color: black; /* altera a cor de todos os links das páginas */
+  }
+
+
+
+  body {
+    background-color: var(--main-bg-color);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Roboto", sans-serif;
+  }
+
+
+  /*
+  ===========================================
+  Header
+  ===========================================
+  */
+
+  header nav {
+    display: flex ;
+    justify-content: center;
+  }
+  header nav ul {
+    display: flex;
+    gap: 30px;
+    border: 2px solid #E5E5E5;
+    border-radius: 200px;
+    align-items: center;
+    margin: 2vw 0 1vw 0;
+  }
+  header nav ul li p a.atual {
+    padding: 10px 20px 10px 20px;
+    background-color: #1E1E1E;
+    color: white;
+    border-radius: 20px;
+    display: block;
+    margin: 5px 5px 5px 5px;
+  }
+  header nav ul li p a{
+    padding: 10px 20px 10px 20px;
+    display: block;
+  }
+
+  
+  /*
+  =====================================
+  Banner
+  =====================================
+  */
+  
+  section.banner {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto 0 auto;
+    width: 80%;
+    max-width: 800px;
+  }
+
+  section.banner h1 {
+    font-size: 3rem;
+    width: 50%;
+  }
+  section.banner h1 span {
+    font-weight: bold;
+    font-size: 3.1rem;
+  }
+  section.banner p {
+    font-size: 1.3rem;
+    color: #5A5A5A;
+  }
