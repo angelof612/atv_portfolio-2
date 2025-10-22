@@ -68,16 +68,18 @@
   */
   
   section.banner {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     justify-content: space-between;
-    margin: 0 auto 0 auto;
+    margin: 5vw auto 0 auto;
     width: 80%;
-    max-width: 800px;
+    max-width: 1000px;
+    align-items: first baseline;
   }
 
   section.banner h1 {
     font-size: 3rem;
-    width: 50%;
+    /*width: 50%;*/
   }
   section.banner h1 span {
     font-weight: bold;
@@ -86,4 +88,84 @@
   section.banner p {
     font-size: 1.3rem;
     color: #5A5A5A;
+    line-height: 40px;
   }
+
+  /*
+  ====================================
+  Posts
+  ====================================
+  */
+
+  section.posts {
+    margin: 5vw auto 0 auto;
+    width: 80%;
+    max-width: 1000px;
+  }
+  section.posts > ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  section.posts > ul > li {
+    background-color: #FFFFFE;
+    border-radius: 15px;
+    padding: 1.5vw 1.5vw 1.5vw 1.5vw;
+    border: 2px   solid  #E5E5E5;
+    box-shadow: 1px 1px 4px #cacaca;
+  }
+  section.posts > ul > li h2 {
+    font-size: 1.9rem;
+    font-weight: bold;
+    margin: 0 0 1.3vw 0;
+    color: #1E1E1E;
+  }
+  section.posts > ul > li p {
+    color: #757575;
+    line-height: 20px;
+  }
+  section.posts > ul > li ul {
+    display: flex;
+    gap: 20px;
+  }
+  section.posts > ul > li ul li {
+    background-color: #F5F5F5;
+    border-radius: 20px;
+    color: #1E1E1E;
+    font-weight: bold;
+    padding: 5px 10px 5px 10px;
+    font-size: 0.9rem;
+    margin: 10px 0 0 0;
+  }
+
+  /*
+  ========================================
+  Footer
+  ========================================
+  */
+  footer {
+    margin: 5vw auto 0 auto;
+    width: 80%;
+    max-width: 1000px;
+  }
+  footer p {
+    color: #7C7C7C;
+    background-color: white;
+    text-align: center;
+    border-radius: 20px;
+    padding: 20px 0 20px 0;
+    margin: 0 0 20vw 0;
+    border: 1px solid #C2C2C2;
+    box-shadow: 1px 1px 4px #cacaca;
+  }
+
+
+  /*
+  =================================================================
+  =================================================================
+  Projects
+  =================================================================
+  =================================================================
+  */
+  
