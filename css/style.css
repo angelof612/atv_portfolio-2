@@ -168,4 +168,69 @@
   =================================================================
   =================================================================
   */
+
+  /*
+  ===============================================
+  Projects Posts
+  ===============================================
+  */
+
+
+  section.postsProjects {
+    margin: 5vw auto 0 auto;
+    width: 80%;
+    max-width: 1000px;
+  }
+
+  section.postsProjects > ul > li {
+    background-color: #FFFFFE;
+    border-radius: 15px;
+    padding: 2vw 2vw 2vw 2vw;
+    border: 2px   solid  #E5E5E5;
+    box-shadow: 1px 1px 4px #cacaca;
+    margin: 1vw 0 1vw 0;
+  }
+  section.postsProjects > ul > li h2 {
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin: 0 0 1.3vw 0;
+    color: #1E1E1E;
+  }
+  section.postsProjects > ul > li p {
+    color: #757575;
+    line-height: 20px;
+  }
+  section.postsProjects ul img {
+    margin: 10px 0 10px 0;
+  }
+
+
+  /*
+  ================================
+  ================================
+  Contact
+  ]===============================
+  ================================
+  */
+
+  section.redes {
+    margin: 5vw auto 0 auto;
+    width: 80%;
+    max-width: 1000px;
+  }
+  section.redes ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+  section.redes ul li {
+    display: flex;
+    gap: 5px;
+    background-color: #E5E5E5;
+    border: 2px solid #cacaca;
+    border-radius: 20px;
+    padding: 1vw 1vw 1vw 1vw;
+    align-items: center;
+
+  }
   
