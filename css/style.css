@@ -10,7 +10,7 @@
 
 :root {
     --main-bg-color: #F5F5F5;
-    font-size: clamp(0.9375rem, 0.9119rem + 0.1136vw, 3rem);
+    font-size: clamp(0.9375rem, calc(0.9119rem + 0.1536vw), 4rem);
     font-family: "Montserrat", sans-serif;
   }
   a{
@@ -22,6 +22,7 @@
 
   body {
     background-color: var(--main-bg-color);
+    
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -127,6 +128,7 @@
   }
   section.posts > ul > li ul {
     display: flex;
+    flex-wrap: wrap;
     gap: 20px;
   }
   section.posts > ul > li ul li {
@@ -155,7 +157,7 @@
     text-align: center;
     border-radius: 20px;
     padding: 20px 0 20px 0;
-    margin: 0 0 20vw 0;
+    margin: 60px 0 20vw 0;
     border: 1px solid #C2C2C2;
     box-shadow: 1px 1px 4px #cacaca;
   }
@@ -209,7 +211,7 @@
   ================================
   ================================
   Contact
-  ]===============================
+  ================================
   ================================
   */
 
@@ -221,16 +223,66 @@
   section.redes ul {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 30px;
+    gap: 10px;
   }
-  section.redes ul li {
+  section.redes ul li a {
     display: flex;
-    gap: 5px;
-    background-color: #E5E5E5;
     border: 2px solid #cacaca;
-    border-radius: 20px;
     padding: 1vw 1vw 1vw 1vw;
     align-items: center;
-
+    background-color: white;
+    justify-content: center;
+    padding: 10px;
+    font-size: 1.5rem;
+    border-radius: 15px;
   }
   
+
+
+
+  /*==Reseponsividade==*/
+
+  @media only screen and (max-width: 600px) {
+    header nav ul{
+      gap: 10px;
+    }
+    header nav ul li p a{
+      padding: 7px 15px 7px 15px;
+    }
+    
+    section.banner {
+      display: block;
+    }
+    section.banner h1{
+      margin: 0 0 3vw 0;
+
+    }
+    section.posts>ul {
+      display: block;
+      
+    }
+    section.posts>ul>li {
+      margin:30px 0 30px 0;
+      padding: 5vw 7vw 5vw 7vw;
+    }
+    section.posts>ul>li h2 {
+      margin: 0px 0 10px 10px;
+    }
+    section.posts > ul > li ul {
+      gap: 5px;
+    }
+    section.postsProjects ul li{
+      margin: 5vw 0 5vw 0;
+      padding: 6vw;
+
+    }
+    section.redes ul {
+      display: block;
+    }
+
+    section.redes ul li {
+      margin: 15px 0 15px 0;
+    }
+
+
+  }
